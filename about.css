@@ -1,0 +1,612 @@
+*
+{
+    margin: 0;
+    padding:0;
+     color:#2c2c2c;
+     font-family: sans-serif;
+}
+.header
+{
+    height: 60px;
+    background-color: rgb(230, 225, 215);
+    display: flex;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+}
+.link ul
+{
+    display: flex;
+    margin-left: 20%;
+}
+.link a{
+    text-decoration: none;
+    color: #2C2C2C;
+    
+}
+.icon ul
+{
+    display: flex;
+}
+.link li{
+margin-left:8%;
+margin-top: 16%;
+font-size: 14px;
+font-weight: 400;
+
+}
+
+.icon li 
+{
+margin-right: 60%;
+margin-top: 40%;
+font-size: 14px;
+font-weight: 400;
+}
+.header h1{
+    margin-left: 19%;
+    font-weight: 500;
+    margin-right:19%;
+    margin-top: 1%;
+    color: #2C2C2C;
+    font-size: 35px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+/* header closed */
+/* nine */
+.nine
+{
+    width: 100%;
+    height: 360px;
+    /* background-color: #d3b7a3; */
+}
+.nine h5{
+    color: #3c3c3c;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 300;
+    font-size: large;
+padding-top: 40px;
+    margin-left: 43%;
+}
+.ninediv{
+display: flex;
+margin-left: 18%;
+}
+.ninediv1
+{
+    width: 12%;
+    height: 160px;
+    background-color: #3c3c3c;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    margin-top: 4%;
+   background:url(./image/nine1.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.ninediv2
+{
+    width: 12%;
+    height: 160px;
+    background-color: #3c3c3c;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    margin-top: 4%;
+   background:url(./image/nine2.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.ninediv3
+{
+    width: 12%;
+    height: 160px;
+    background-color: #3c3c3c;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    margin-top: 4%;
+   background:url(./image/nine3.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.ninediv4
+{
+    width: 12%;
+    height: 160px;
+    background-color: #3c3c3c;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    margin-top: 4%;
+   background:url(./image/nine4.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.ninediv5
+{
+    width: 12%;
+    height: 160px;
+    background-color: #3c3c3c;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    margin-top: 4%;
+   background:url(./image/nine5.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.ninediv6
+{
+    width: 12%;
+    height: 160px;
+    background-color: #3c3c3c;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    margin-top: 4%;
+   background:url(./image/nine6.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+/* footer */
+.footer {
+  background-color: #e5e1d8;
+  color: #3c3c3c;
+  font-family: Georgia, 'Times New Roman', serif;
+  padding: 50px 80px;
+  line-height: 1.6;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 40px;
+}
+
+.footer-about p {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.footer-about a {
+  color: #b37452;
+  text-decoration: none;
+}
+
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  margin-right: 10px;
+  font-size: 18px;
+  color: #3c3c3c;
+  border: 1px solid #3c3c3c;
+  padding: 6px 8px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.footer-links h4,
+.footer-newsletter h4 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #3c3c3c;
+}
+.footer-links{
+    font-size: 12px;
+}
+
+.footer-links .highlight a {
+  color: #b37452;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.footer-newsletter form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-newsletter input {
+  padding: 7px;
+  border: 1px solid #aaa;
+  font-size: 12px;
+  outline: none;
+}
+
+.footer-newsletter button {
+  padding: 3px;
+  background: #222;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #ccc;
+  padding-top: 25px;
+  font-size: 12px;
+  color: #555;
+}
+
+.footer-nav {
+  margin-bottom: 15px;
+}
+
+.footer-nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #b37452;
+  font-size: 12px;
+}
+
+.footer-copy {
+  margin: 10px auto;
+  max-width: 800px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-copy.small {
+  font-size: 12px;
+  color: #777;
+}
+/* second */
+.second
+{
+    width: 100%;
+    height: 720px;
+    background-color: rgb(230, 225, 215);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 85%);
+    display:flex;
+
+}
+.secondprt1
+{
+    width: 35%;
+    height:500px ;
+    
+}
+.secondprt2
+{
+    
+     height:500px ;
+     background-color: #e5e1d8;
+     width: 50%;
+}
+.secondprt2 p{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: 500;
+  font-size: larger;
+}
+.secondprt1 h2{
+  font-family: "Playwrite HU", cursive;
+  color: white;
+  margin-left: 58%;
+  font-size: larger;
+  margin-top: 14%;
+  font-weight: 700;
+}
+/* third */
+.third
+{
+    width: 100%;
+    height: 360px;
+    /* background-color: #d3b7a3; */
+}
+.thirddiv{
+display: flex;
+margin-left: 10%;
+}
+.thirddiv1
+{
+    width: 13%;
+    height: 210px;
+    background-color: #3c3c3c;
+    margin-bottom: 10px;
+    margin-top: 4%;
+   background:url(./image/aboutthird1.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.thirddiv2
+{
+    width: 13%;
+    height: 210px;
+    background-color: #3c3c3c;
+    margin-bottom: 10px;
+    margin-top: 4%;
+   background:url(./image/aboutthird2.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.thirddiv3
+{
+    width: 13%;
+    height: 210px;
+    background-color: #3c3c3c;
+    margin-bottom: 10px;
+    margin-top: 4%;
+   background:url(./image/aboutthird3.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.thirddiv4
+{
+    width: 13%;
+    height: 210px;
+    background-color: #3c3c3c;
+    margin-bottom: 10px;
+    margin-top: 4%;
+   background:url(./image/aboutthird4.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.thirddiv5
+{
+    width: 13%;
+    height: 210px;
+    background-color: #3c3c3c;
+    margin-bottom: 10px;
+    margin-top: 4%;
+   background:url(./image/aboutthird5.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.thirddiv6
+{
+    width: 13%;
+    height: 210px;
+    background-color: #3c3c3c;
+    margin-bottom: 10px;
+    margin-top: 4%;
+   background:url(./image/aboutthird6.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.thirddiv7
+{
+    width: 13%;
+    height: 210px;
+    background-color: #3c3c3c;
+    margin-bottom: 10px;
+    margin-top: 4%;
+   background:url(./image/aboutthird7.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+/* fourth */
+.fourth
+{
+    width: 100%;
+    height: 520px;
+    display:flex;
+
+}
+.fourthprt1
+{
+    width: 35%;
+    height:500px ;
+    
+}
+.fourthprt2
+{
+    
+     height:540px ;
+     width: 55%;
+}
+.fourthprt2 p{
+  font-size: 13px;
+  color: #555;
+  font-weight: 400;
+}
+.fourthprt1 h2{
+  color: #2C2C2C;
+  margin-left: 50%;
+  font-size: small;
+  margin-top: 14%;
+  font-weight: 400;
+}
+/* fivth */
+.fivth
+{
+    width: 100%;
+    height: 1050px;
+    display:flex;
+
+}
+.fivthprt1
+{
+    width: 35%;
+    height:500px ;
+    
+}
+.fivthprt2
+{
+    
+     height:560px ;
+     width: 55%;
+}
+.fivthprt2 p{
+  font-size: 13px;
+  color: #555;
+  font-weight: 400;
+}
+.fivthprt1 h2{
+  color: #2C2C2C;
+  margin-left: 50%;
+  font-size: small;
+  margin-top: 14%;
+  font-weight: 400;
+}
+/* sixth */
+.sixth
+{
+    width: 100%;
+    height: 590px;
+   background-color: rgb(230, 225, 215);
+    display:flex;
+
+}
+.sixthprt1
+{
+    width: 35%;
+    height:500px ;
+    
+}
+.sixthprt2
+{
+    
+     height:500px ;
+     width: 55%;
+}
+.sixthprt2 p{
+  font-size: 13px;
+  color: #555;
+  font-weight: 400;
+}
+.sixthprt1 h2{
+  color: #2C2C2C;
+  margin-left: 50%;
+  font-size: small;
+  margin-top: 14%;
+  font-weight: 400;
+}
+.sixthprt2 span{
+  color: #b37452;
+  text-decoration: underline;
+}
+/* =====================
+   RESPONSIVE STYLES
+   ===================== */
+@media (max-width: 800px) {
+
+  /* Header */
+  .header {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 10px;
+  }
+  .header h1 {
+    font-size: 22px;
+    margin: 10px 0;
+  }
+  .link ul, .icon ul {
+    flex-direction: column;
+    margin: 10px 0;
+    padding: 0;
+    align-items: center;
+    gap: 10px;
+  }
+  .link li, .icon li {
+    margin: 5px 0;
+  }
+
+  /* Section (second, fourth, fifth, sixth) */
+  .second, .fourth, .fivth, .sixth {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+  }
+  .secondprt1, .fourthprt1, .fivthprt1, .sixthprt1,
+  .secondprt2, .fourthprt2, .fivthprt2, .sixthprt2 {
+    width: 100%;
+    height: auto;
+    margin: 10px 0;
+    text-align: center;
+  }
+  .secondprt2 p, 
+  .fourthprt2 p, 
+  .fivthprt2 p, 
+  .sixthprt2 p {
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 0 10px;
+  }
+
+  /* Third section (image grid) */
+  .thirddiv {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 0;
+    gap: 10px;
+  }
+  .thirddiv > div {
+    width: 45%;
+    height: 150px;
+  }
+
+  /* Nine section */
+  .nine {
+    height: auto;
+    padding: 20px;
+  }
+  .nine h5 {
+    margin: 0 auto 20px;
+    text-align: center;
+  }
+  .ninediv {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 0;
+    gap: 10px;
+  }
+  .ninediv > div {
+    width: 45%;
+    height: 140px;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 30px 20px;
+    text-align: center;
+  }
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .footer-newsletter form {
+    align-items: center;
+  }
+  .footer-newsletter input,
+  .footer-newsletter button {
+    width: 100%;
+    max-width: 300px;
+  }
+  .footer-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
